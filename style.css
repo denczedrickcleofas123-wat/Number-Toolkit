@@ -1,0 +1,170 @@
+body {
+    background-color: #dbeafe;
+    font-family: Verdana, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #1f2937;
+}
+
+h2 {
+    color: #1e3a8a;
+    font-size: 26px;
+    text-align: center;
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #3b82f6;
+}
+
+h3 {
+    color: #1e40af;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+hr {
+    border: 1px solid #e5e7eb;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+.left {
+    background-color: white;
+    width: 40%;
+    padding: 25px;
+    margin: 12px;
+    border-top: 6px solid #3b82f6;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px gray;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.right {
+    background-color: white;
+    width: 40%;
+    padding: 25px;
+    margin: 12px;
+    border-top: 6px solid #10b981;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px gray;
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+}
+
+#num {
+    width: 90%;
+    padding: 12px;
+    font-size: 18px;
+    text-align: center;
+    border: 2px solid #9ca3af;
+    border-radius: 8px;
+}
+
+#num:focus {
+    border: 2px solid #3b82f6;
+    background-color: #eff6ff;
+}
+
+button {
+    padding: 10px 28px;
+    margin: 10px 6px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 25px;
+}
+
+.check {
+    background-color: #3b82f6;
+}
+
+.check:hover {
+    background-color: #1d4ed8;
+}
+
+.clear {
+    background-color: #ef4444;
+}
+
+.clear:hover {
+    background-color: #b91c1c;
+}
+
+#type {
+    color: #4b5563;
+    font-size: 17px;
+    font-weight: bold;
+    background-color: #f3f4f6;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+#Result {
+    color: #1e3a8a;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#table {
+    background-color: #f0fdf4;
+    padding: 10px;
+    line-height: 1.8;
+    border-left: 4px solid #10b981;
+    border-radius: 6px;
+}
+
+#sum {
+    color: #047857;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+@media screen and (max-width: 768px) {
+    .left {
+        width: 80%;
+    }
+
+    .right {
+        width: 80%;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 8px;
+        background-color: #fef9c3;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .left {
+        width: 80%;
+        padding: 15px;
+    }
+
+    .right {
+        width: 80%;
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    button {
+        font-size: 14px;
+    }
+};
